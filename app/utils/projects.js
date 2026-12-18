@@ -353,5 +353,21 @@ export const PROJECTS = [
     ],
     tags: ["TypeScript", "Node.js", "NPM"],
     repository: "https://github.com/ahmedrangel/media-scraper"
+  },
+  {
+    id: "streamer-emotes",
+    type: "npm",
+    name: "streamer-emotes",
+    url: "https://www.npmjs.com/package/streamer-emotes",
+    desc_es: "Librería desarrollada con TypeScript para obtener emotes de Twitch, BTTV, FFZ y 7TV de un canal de Twitch.",
+    desc_en: "A TypeScript-first library to get Twitch, BTTV, FFZ, and 7TV emotes for a Twitch channel.",
+    start_month: 3,
+    start_year: 2026,
+    end_month: null,
+    end_year: null,
+    desc_li_es: null,
+    desc_li_en: null,
+    tags: ["TypeScript", "Node.js", "NPM"],
+    repository: "https://github.com/ahmedrangel/streamer-emotes"
   }
 ];
