@@ -363,10 +363,10 @@ export const PROJECTS = [
     end_month: null,
     end_year: null,
     desc_li_es: [
-      "Supported platforms: Facebook, Instagram, Reddit, Threads, Tiktok, Twitch, X (formerly Twitter)"
+      "Plataformas compatibles: Facebook, Instagram, Reddit, Threads, Tiktok, Twitch, X (anteriormente Twitter)"
     ],
     desc_li_en: [
-      "Plataformas compatibles: Facebook, Instagram, Reddit, Threads, Tiktok, Twitch, X (anteriormente Twitter)"
+      "Supported platforms: Facebook, Instagram, Reddit, Threads, Tiktok, Twitch, X (formerly Twitter)"
     ],
     tags: ["TypeScript", "Node.js", "NPM"],
     repository: "https://github.com/ahmedrangel/media-scraper"
