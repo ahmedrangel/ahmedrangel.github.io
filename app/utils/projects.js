@@ -42,23 +42,6 @@ export const PROJECTS = [
     repository: "https://github.com/ahmedrangel/animed"
   },
   {
-    id: "unbotme",
-    type: "web",
-    name: "Unbot.me",
-    url: "https://unbot.me",
-    desc_es: "Unbotme es un bot para Twitch diseñado para banear automáticamente a bots identificados que suelen acechar persistentemente en múltiples canales.",
-    desc_en: "Unbotme is a bot for Twitch designed to automatically ban identified bots that persistently lurk in channels.",
-    images: ["unbotme-website.jpg"],
-    start_month: 1,
-    start_year: 2024,
-    end_month: 11,
-    end_year: 2024,
-    desc_li_es: null,
-    desc_li_en: null,
-    tags: ["Nuxt", "Vue.js", "JavaScript", "TypeScript", "Node.js", "HTML", "CSS", "Bootstrap 5", "Cloudflare Pages", "WebSocket", "Twitch API"],
-    repository: "https://github.com/ahmedrangel/unbot.me"
-  },
-  {
     id: "drawmond",
     type: "web",
     name: "Drawmond",
