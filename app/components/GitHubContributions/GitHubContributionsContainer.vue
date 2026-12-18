@@ -21,7 +21,7 @@ const formatStars = (stars: number) => {
       :to="`https://github.com/${data.repo}`"
       target="_blank"
       relative
-      :class="['overflow-hidden shadow-sm flex-shrink-0', data.type === 'Organization' ? 'rounded-3' : 'rounded-circle']"
+      :class="['overflow-hidden shadow-sm flex-shrink-0', data.type === 'Organization' ? 'rounded-1' : 'rounded-circle']"
     >
       <img :src="`https://github.com/${data.repo.split('/')[0]}.png`" :alt="data.repo" style="max-width: 42px;">
     </NuxtLink>

@@ -35,53 +35,55 @@ onMounted(() => {
     <NuxtLink class="navbar-brand py-0" to="/">
       <span>{{ t("name_abreviated") }}</span>
     </NuxtLink>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar" aria-controls="collapsibleNavbar" :aria-label="t('toggle_navigation')">
       <span class="navbar-toggler-icon" />
     </button>
     <div id="collapsibleNavbar" ref="collapsibleNav" class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto align-items-center d-flex gap-4">
+      <ul class="navbar-nav ms-auto align-items-center d-flex gap-2">
         <li class="nav-item">
-          <NuxtLink to="/#about" @click="collapseNav()">
+          <NuxtLink class="nav-link" to="/#about" @click="collapseNav()">
             <span>{{ t("about") }}</span>
           </NuxtLink>
         </li>
         <li class="nav-item">
-          <NuxtLink to="/#work-experience" @click="collapseNav()">
+          <NuxtLink class="nav-link" to="/#work-experience" @click="collapseNav()">
             <span>{{ t("work_experience") }}</span>
           </NuxtLink>
         </li>
         <li class="nav-item">
-          <NuxtLink to="/#skills" @click="collapseNav()">
+          <NuxtLink class="nav-link" to="/#skills" @click="collapseNav()">
             <span>{{ t("skills") }}</span>
           </NuxtLink>
         </li>
         <li class="nav-item">
-          <NuxtLink to="/#projects" @click="collapseNav()">
+          <NuxtLink class="nav-link" to="/#projects" @click="collapseNav()">
             <span>{{ t("projects") }}</span>
           </NuxtLink>
         </li>
         <li class="nav-item">
-          <NuxtLink to="/#open-source-contributions" @click="collapseNav()">
+          <NuxtLink class="nav-link" to="/#open-source-contributions" @click="collapseNav()">
             <span>{{ t("contributions") }}</span>
           </NuxtLink>
         </li>
         <li class="nav-item">
-          <NuxtLink :to="lang === 'es' ? INFO.resume.es : INFO.resume.en " target="_blank" @click="collapseNav()">
+          <NuxtLink class="nav-link" :to="`/${lang === 'es' ? INFO.resume.es : INFO.resume.en}`" target="_blank" external rel="noopener noreferrer" @click="collapseNav()">
             <span>{{ t("resume") }}</span>
           </NuxtLink>
         </li>
         <li class="nav-item dropdown text-center">
-          <span id="navbardrop" class="dropdown-toggle" data-bs-toggle="dropdown">{{ t("lang").toUpperCase() }}</span>
-          <div class="dropdown-menu" role="button">
-            <span class="dropdown-item" @click="setLang('es')">ES</span>
-            <span class="dropdown-item" @click="setLang('en')">EN</span>
+          <button id="navbardrop" class="nav-link dropdown-toggle border-0 bg-transparent" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            {{ t("lang").toUpperCase() }}
+          </button>
+          <div class="dropdown-menu">
+            <button class="dropdown-item" type="button" @click="setLang('es')">ES</button>
+            <button class="dropdown-item" type="button" @click="setLang('en')">EN</button>
           </div>
         </li>
         <li class="nav-item align-self-center">
           <div class="form-check form-switch p-0 m-0">
-            <input id="flexSwitchCheckChecked" v-model="dark" class="form-check-input p-0 m-0 dark-mode-input" type="checkbox" role="button" @change="toggleTheme()">
+            <input id="flexSwitchCheckChecked" v-model="dark" class="form-check-input p-0 m-0 dark-mode-input" type="checkbox" @change="toggleTheme()">
             <span class="slider" />
-            <label class="form-check-label" for="flexSwitchCheckChecked" />
+            <label class="form-check-label visually-hidden" for="flexSwitchCheckChecked">{{ t("toggle_theme") }}</label>
           </div>
         </li>
       </ul>

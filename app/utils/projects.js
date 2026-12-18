@@ -338,7 +338,6 @@ export const PROJECTS = [
     type: "npm",
     name: "media-scraper",
     url: "https://www.npmjs.com/package/media-scraper",
-    images: ["media-scraper.png"],
     desc_es: "A TypeScript-first, multi-platform social media scraping library with no API keys, authentication, browser automation, or cookies required.",
     desc_en: "Librería de scraping de redes sociales multiplataforma, desarrollada con TypeScript, sin necesidad de claves de API, autenticación, automatización de navegador ni cookies.",
     start_month: 7,

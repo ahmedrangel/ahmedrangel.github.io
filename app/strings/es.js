@@ -8,6 +8,8 @@ export default {
   degree: "Lic. Ingeniería en Sistemas y Computación",
   bachelor: "Bachiller en Ciencias",
   years_old: "años",
+  toggle_navigation: "Alternar navegación",
+  toggle_theme: "Cambiar tema de color",
   address: "Ciudad de Panamá, Panamá",
   address2: "La Chorrera, Panamá",
   education: "Eduación",

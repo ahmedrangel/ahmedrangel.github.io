@@ -8,6 +8,8 @@ export default {
   degree: "Computer and Systems Engineering",
   bachelor: "High School Diploma, Science",
   years_old: "years old",
+  toggle_navigation: "Toggle navigation",
+  toggle_theme: "Toggle color theme",
   address: "Panama City, Panama",
   address2: "La Chorrera, Panama",
   education: "Education",
