@@ -48,5 +48,6 @@ export default {
   view: "Ver",
   open_source_contributions: "Contribuciones Open Source",
   contributions: "Contribuciones",
-  work_experience: "Experiencia Laboral"
+  work_experience: "Experiencia Laboral",
+  ai_tools: "Herramientas de IA"
 };

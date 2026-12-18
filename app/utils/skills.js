@@ -93,6 +93,14 @@ export const SKILLS = [
     ]
   },
   {
+    skill_id: "ai_tools",
+    skills: [
+      { name: "GitHub Copilot", icon: "logos:github-copilot" },
+      { name: "Claude Code", icon: "logos:claude-code" },
+      { name: "Kiro", icon: "logos:kiro" }
+    ]
+  },
+  {
     skill_id: "api_integration",
     skills: [
       { name: "Cloudflare", icon: "logos:cloudflare-icon" },
